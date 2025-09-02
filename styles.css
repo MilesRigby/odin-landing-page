@@ -142,6 +142,23 @@ body {
 .quote {
     flex: 1;
     background-color: #E5E7EB;
+
+    .content {
+        display: flex;
+        flex-direction: column;
+        width: 43vw;
+
+        .quote-text {
+            color: #1F2937;
+            font-size: 24px;
+            font-weight: 300;
+        }
+
+        .quote-attribution {
+            align-self: flex-end; /* Quote attribution on right side of above quote */
+            font-weight: 700;
+        }
+    }
 }
 
 .call-to-action {
