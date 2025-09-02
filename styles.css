@@ -10,8 +10,37 @@ body {
 
 .page {
     width: 75vw;
+    height: 100vh;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    align-items: center;
+    align-items: stretch;
+}
+
+.header {
+    flex: 1;
+    background-color: #1F2937;
+}
+
+.intro {
+    flex: 1;
+    background-color: #1F2937;
+}
+
+.info {
+    flex: 1;
+}
+
+.quote {
+    flex: 1;
+    background-color: #E5E7EB;
+}
+
+.call-to-action {
+    flex: 1;
+}
+
+.footer {
+    flex: 1;
+    background-color: #1F2937;
 }
