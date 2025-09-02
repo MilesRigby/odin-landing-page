@@ -9,6 +9,8 @@ body {
     justify-content: center;
 }
 
+/*  Ensures the backgrounds of each setion extend to a set width, 
+    and adds bars down either side of the main content */
 .page {
     width: 75vw;
     height: 100vh;
@@ -18,23 +20,36 @@ body {
     align-items: stretch;
 }
 
-.header {
-    height: 3vh;
-    background-color: #1F2937;
+/* Makes each section a flex box with centered content */
+.section {
     display: flex;
     justify-content: center;
     align-items: center;
+}
+
+/*  Makes the content of each section have a set width on the page, and centers it.
+    flex-direction is left as row, but can be modified with more specific .content calls */
+.content {
+    width: 53vw;
+    display: flex;
+    justify-content: center;
+    align-self: center;
+}
+
+/*  Styling for the header - takes a set proportion of the height of the screen; doesn't stretch
+    like most other sections. */
+.header {
+    height: 3vh;
+    background-color: #1F2937;
 
     .content {
-        width: 53vw;
-        display: flex;
         gap: 16px;
         align-items: baseline;
 
         .logo-text {
             margin-right: auto;
-            color: white;
-            font-size: 15px;
+            color: #F9FAF8;
+            font-size: 16px;
             font-weight: 700;
         }
 
@@ -48,6 +63,31 @@ body {
 .intro {
     flex: 1;
     background-color: #1F2937;
+
+    .content {
+        align-items: center;
+        gap: 30px;
+
+        .main .title {
+            font-size: 32px;
+            color: #F9FAF8;
+            font-weight: 700;
+        }
+
+        .main .text {
+            font-size: 12px;
+            color: #E5E7EB;
+        }
+
+        .main button {
+            border: 0px;
+            border-radius: 5px;
+            padding: 5px 20px;
+            background-color: #3882F6;
+            font-size: 12px;
+            color: #E5E7EB;
+        }
+    }
 }
 
 .info {
