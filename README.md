@@ -1,6 +1,11 @@
 # odin-landing-page
 Made as part of The Odin Project's Foundations course, recreating a known layout for a webpage using HTML/CSS
 
+page-design.png - This is a screenshot of what the website looks like when desplayed on my monitor.
+                  As I have not yet learned fully responsive design methods issues may arise on other
+                  monitors when looking at the GitHub Pages site, which can be seen at:
+                  https://milesrigby.github.io/odin-landing-page/
+
 index.html - describes the content of the page, split into sections each with their own content.
              Uses many divs and classes to organise content for easy css styling.
 
